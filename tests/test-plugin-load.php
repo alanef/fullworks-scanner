@@ -28,7 +28,7 @@ class Test_Plugin_Load extends Scanner_Test_Case {
 
 	public function test_readme_declares_wp_and_php_requirements() {
 		$readme = file_get_contents( FULLWORKS_SCANNER_PLUGIN_DIR . 'readme.txt' );
-		$this->assertMatchesRegularExpression( '/^Tested up to:\s*7\.1/m', $readme );
+		$this->assertMatchesRegularExpression( '/^Tested up to:\s*7\.2/m', $readme );
 		$this->assertMatchesRegularExpression( '/^Requires at least:\s*6\.8/m', $readme );
 		$this->assertMatchesRegularExpression( '/^Requires PHP:\s*7\.4/m', $readme );
 	}
